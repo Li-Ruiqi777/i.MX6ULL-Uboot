@@ -1,16 +1,16 @@
-if TARGET_MX6ULL_14X14_EVK || TARGET_MX6ULL_9X9_EVK
+if TARGET_MX6ULL_LRQ || TARGET_MX6ULL_9X9_EVK
 
 config SYS_BOARD
-	default "mx6ullevk"
+	default "mx6ull_lrq"
 
 config SYS_VENDOR
 	default "freescale"
 
 config SYS_CONFIG_NAME
-	default "mx6ullevk"
+	default "mx6ull_lrq"
 
 config IMX_CONFIG
-	default "board/freescale/mx6ullevk/imximage.cfg"
+	default "board/freescale/mx6ull_lrq/imximage.cfg"
 
 config TEXT_BASE
 	default 0x87800000

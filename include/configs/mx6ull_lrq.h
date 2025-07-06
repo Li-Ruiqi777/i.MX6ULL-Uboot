@@ -5,8 +5,8 @@
  *
  * Configuration settings for the Freescale i.MX6UL 14x14 EVK board.
  */
-#ifndef __MX6ULLEVK_CONFIG_H
-#define __MX6ULLEVK_CONFIG_H
+#ifndef __MX6ULL_LRQ_CONFIG_H
+#define __MX6ULL_LRQ_CONFIG_H
 
 #include <asm/arch/imx-regs.h>
 #include <linux/sizes.h>
@@ -165,6 +165,8 @@
 					"setenv fdt_file imx6ull-9x9-evk.dtb; fi; " \
 				"if test $board_name = EVK && test $board_rev = 14X14; then " \
 					"setenv fdt_file imx6ull-14x14-evk.dtb; fi; " \
+				"if test $board_name = LRQ && test $board_rev = 14X14; then " \
+					"setenv fdt_file imx6ull-lrq-evk.dtb; fi; " \
 				"if test $fdt_file = undefined; then " \
 					"echo WARNING: Could not determine dtb to use; " \
 				"fi; " \
@@ -176,6 +178,8 @@
 				"if test $board_name = EVK && test $board_rev = 9X9; then " \
 					"setenv tee_file uTee-6ullevk; fi; " \
 				"if test $board_name = EVK && test $board_rev = 14X14; then " \
+					"setenv tee_file uTee-6ullevk; fi; " \
+				"if test $board_name = LRQ && test $board_rev = 14X14; then " \
 					"setenv tee_file uTee-6ullevk; fi; " \
 				"if test $tee_file = undefined; then " \
 					"echo WARNING: Could not determine tee to use; " \

@@ -7,7 +7,7 @@
  * of the License, or (at your option) any later version.
  */
 
-#include "imx6ull-14x14-evk.dts"
+#include "imx6ull-lrq.dts"
 
 &usdhc2 {
 	pinctrl-names = "default", "state_100mhz", "state_200mhz";
